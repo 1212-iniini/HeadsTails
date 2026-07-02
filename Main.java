@@ -6,7 +6,7 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("What is your name?");
+        System.out.println("Who are you?");
         System.out.print("> ");
 
         String name = scanner.nextLine();
@@ -34,9 +34,9 @@ public class Main {
         System.out.println("Heads: " + heads + ", Tails: " + tails);
 
         if (heads > tails) {
-            System.out.println("You won");
+            System.out.println(name + " won!");
         } else {
-            System.out.println("You lost");
+            System.out.println(name + " lost!");
         }
     }
 }
